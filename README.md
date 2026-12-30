@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Accessibility Batch Scan is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tidybutton.com/
+Accessibility Batch Scan is a hosted Model Context Protocol (MCP) service from Tidy Button, operated by Digital Shijil LLC, that fetches public web pages and checks their static HTML against a set of WCAG 2.2 success criteria: missing alt text, unlabelled form controls, missing or invalid page language, empty or generic link text, unnamed buttons, missing titles, disabled zoom, skipped headings, missing main landmarks and known colour contrast. It also offers a contrast calculator, and on the Pro plan background URL batches with CSV/HTML reports, scan history comparison and weekly watched-page re-scans with email alerts. It is added to Claude as a custom connector with email one-time-code sign-in.
+
+**Areas:** Accessibility · WCAG · MCP · Web Scanning · Contrast · Compliance · Tidy Button
+
+## Accessibility Batch Scan on APIs.io
+
+Everything profiled for Accessibility Batch Scan is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tidybutton-com/](https://apis.io/providers/tidybutton-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Accessibility Batch Scan MCP Server](https://apis.io/apis/tidybutton-com/accessibility-batch-scan-mcp/) — Remote Model Context Protocol server at https://a11y.tidybutton.com/mcp, authenticated with OAuth (dynamic client registration and an email sign-in code),…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Accessibility Batch Scan Authentication](https://apis.io/security/tidybutton-com/tidybutton-com-authentication/)
+- [Accessibility Batch Scan Domain Security](https://apis.io/security/tidybutton-com/tidybutton-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Accessibility Batch Scan Scopes](https://apis.io/scopes/tidybutton-com/tidybutton-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Accessibility Batch Scan Plans Pricing](https://apis.io/plans/tidybutton-com/tidybutton-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Accessibility Batch Scan Rate Limits](https://apis.io/rate-limits/tidybutton-com/tidybutton-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://a11y.tidybutton.com/)
+- [Documentation](https://a11y.tidybutton.com/docs)
+- [Pricing](https://a11y.tidybutton.com/pricing)
+- [Support](https://a11y.tidybutton.com/support)
+- [Terms of service](https://a11y.tidybutton.com/terms)
+- [Privacy policy](https://a11y.tidybutton.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 27.0** — thin · rubric 0.45.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 0.0 |
+| Contract governance | 16.4 |
+| Operational transparency | 25.7 |
+| Developer ergonomics | 25.6 |
+| Access clarity | 40.9 |
+
+**Agent readiness 23.8** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+
+**Regulatory alignment 28.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tidybutton-com/](https://apis.io/providers/tidybutton-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Accessibility Batch Scan: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tidybutton-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
